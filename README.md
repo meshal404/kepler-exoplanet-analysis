@@ -34,9 +34,7 @@ kepler-exoplanet-analysis/
 │   ├── summary_results.csv       # grouped summary per disposition
 │   ├── effect_sizes.csv          # GroupComparison results (raw and log10 Cohen's d)
 │   └── figures/                  # fig1 ... fig4 PNG files
-├── report/
-│   ├── report.pdf                # 4-6 page report
-│   └── report.docx               # editable source of the report
+├── report.pdf         
 └── contribution_and_ai_log.md    # who did what, reviews, AI use
 ```
 
