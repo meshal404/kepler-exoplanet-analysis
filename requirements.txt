@@ -1,0 +1,8 @@
+# Versions the full notebook was last run with (Python 3.13).
+# Before the final ZIP: run "Restart Kernel and Run All Cells" on your own machine,
+# then replace these with the versions you actually used (pip show pandas numpy matplotlib seaborn).
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
