@@ -21,11 +21,11 @@ kepler-exoplanet-analysis/
 ├── README.md                     # this file
 ├── requirements.txt              # packages and versions
 ├── analysis.ipynb                # main notebook: loading -> cleaning -> analysis -> figures -> conclusions
-├── data_loader.py                # load_data, validate_columns, inspect_data, COLUMN_INFO (Member A)
-├── cleaning.py                   # quality_report, clean_data, add_derived_columns, filter, grouped_summary (Member A)
-├── analysis_tasks.py             # AnalysisTask, CategorySummary, GroupComparison, run_all (Member B)
-├── numeric_ops.py                # to_matrix, standardize, group_mean_difference, correlation_matrix (Member B)
-├── plots.py                      # one function per figure (Member C)
+├── data_loader.py                # load_data, validate_columns, inspect_data, COLUMN_INFO (Meshal)
+├── cleaning.py                   # quality_report, clean_data, add_derived_columns, filter, grouped_summary (Meshal)
+├── analysis_tasks.py             # AnalysisTask, CategorySummary, GroupComparison, run_all (Ahmed)
+├── numeric_ops.py                # to_matrix, standardize, group_mean_difference, correlation_matrix (Ahmed)
+├── plots.py                      # one function per figure (Ali)
 ├── data/
 │   ├── cumulative.csv            # raw Kepler KOI table (local copy)
 │   └── source_and_license.md     # source, access date, license, attribute meanings and units
