@@ -10,7 +10,6 @@
 | Publisher on Kaggle | NASA (Kaggle account `nasa`), uploaded by Aleksey Bilogur |
 | Original source | NASA Exoplanet Archive, Kepler Objects of Interest (KOI) Cumulative Table, operated by Caltech/IPAC for NASA. https://exoplanetarchive.ipac.caltech.edu (DOI: 10.26133/NEA4) |
 | Kaggle version | Version 2, last updated 10 October 2017 |
-| Download date | [fill in: date the team downloaded the file] |
 | License checked on | 5 December 2026 |
 | Size of the file | 9,564 rows × 50 columns |
 
